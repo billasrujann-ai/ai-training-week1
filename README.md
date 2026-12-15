@@ -1,1 +1,1 @@
-﻿AI Training Week 1 - Day 4 Project
+﻿AI Training Week 1 - Updated from Branch B
