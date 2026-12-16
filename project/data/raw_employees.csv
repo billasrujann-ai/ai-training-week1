@@ -1,0 +1,11 @@
+emp_id,name,department,city,hire_date,salary,rating
+101,  arun kumar , it ,chennai,2022-03-15,"₹55,000",4.2
+102,Divya Sharma,HR, HYDERABAD ,15/07/2021,48000,3.9
+103,ravi teja,Sales,Chennai,2023-01-10,62000,
+104,Sneha Nair,,bengaluru,2020-11-05,75000,4.8
+105,Kiran Rao,IT,Chennai,invalid-date,,4.1
+102,Divya Sharma,HR, HYDERABAD ,15/07/2021,48000,3.9
+106,  meghana p ,Finance,hyderabad,2021-09-20,67000,4.5
+107,Vikram Sen,IT,Chennai,2019-06-01,350000,4.9
+108,Ananya Roy,Sales,Bengaluru,2023-05-18,52000,3.7
+109,  rohit verma,it, chennai ,2022-12-12,59000,

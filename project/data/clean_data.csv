@@ -1,0 +1,10 @@
+emp_id,name,department,city,hire_date,salary,rating,rating_missing_flag,salary_outlier_flag,salary_clean
+101,Arun Kumar,It,Chennai,2022-03-15,55000,4.2,False,False,55000
+102,Divya Sharma,Hr,Hyderabad,2021-07-15,48000,3.9,False,False,48000
+103,Ravi Teja,Sales,Chennai,2023-01-10,62000,4.15,True,False,62000
+104,Sneha Nair,It,Bengaluru,2020-11-05,75000,4.8,False,False,75000
+105,Kiran Rao,It,Chennai,,59000,4.1,False,False,59000
+106,Meghana P,Finance,Hyderabad,2021-09-20,67000,4.5,False,False,67000
+107,Vikram Sen,It,Chennai,2019-06-01,350000,4.9,False,True,85000
+108,Ananya Roy,Sales,Bengaluru,2023-05-18,52000,3.7,False,False,52000
+109,Rohit Verma,It,Chennai,2022-12-12,59000,4.15,True,False,59000
